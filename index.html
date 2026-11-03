@@ -126,10 +126,12 @@
         
         /* Print styles: use full width and tighter spacing */
         @page {
+            size: A4;
             margin: 10mm;
         }
         @media print {
             body {
+                zoom: 0.9;
                 max-width: none;
                 width: 100%;
                 margin: 0;
@@ -176,21 +178,16 @@
     <div class="top-section">
         <div class="left-column">
             <h2>About Me</h2>
-            <p style="font-size: 13px; margin: 0;">
-                Senior Full-Stack Engineer, 7 years: web apps, backend systems, web3, AI-driven products.
-                <br>
-                Backend focus: async Python (FastAPI, asyncio), Node.js. I build architecture from scratch and take it into production.
-                <br>
-                Early adopter of Claude Code (and Cline before that). My philosophy is an 80/20 split: AI agents (Claude+Codex) handle 80% of code and tests, I handle the other 20% - planning, reviewing and fixing what they got wrong.
-                <br><br>
-                Startup background, no fixed tickets - I question decisions when I see a faster or cleaner way.
-                <br>
-                Active bug bounty hunter with payouts from OpenAI and Yandex.
-                <br>
-                Recent projects: pic2reel.com (AI video ads); 
-                no.cd (real-time trading analytics platform with WebSocket ingestion, 30+ indicators, CVD/OI, lightweight-charts);
-                ny.gy (AI-powered BTC trading Hyperliquid bot).
-            </p>
+            <ul>
+                <li>7 years in full-stack engineering. AI agents accelerate my work from architecture to production.</li>
+                <li>Early adopter: ChatGPT from its first versions; Cline before Claude Code.</li>
+                <li>CLI-only: Claude Code leads, Codex reviews, Gemini offers another perspective; Kimi and GLM via OpenCode.</li>
+                <li>Run multiple agents across terminals and desktops, working on several projects in parallel.</li>
+                <li>Know AI bottlenecks firsthand. Brainstorm and design complex systems; ship features to production fast.</li>
+                <li>Startup background, no fixed tickets - I question decisions when I see a faster or cleaner way.</li>
+                <li>Active bug bounty hunter with payouts from OpenAI and Yandex.</li>
+                <li>Recent projects: pic2reel.com (AI video ads), no.cd (trading analytics), ny.gy (BTC trading bot).</li>
+            </ul>
         </div>
         <div class="right-column">
             <h2>Education</h2>
@@ -220,7 +217,7 @@
             <span class="job-separator">:</span>
             <span class="job-company">NDA (Web3 Gaming Startup)</span>
             <span class="job-separator">|</span>
-            <span class="job-date">Oct 2024 - Present • Remote</span>
+            <span class="job-date">Oct 2024 - August 2025 • Remote</span>
         </div>
         <ul>
             <li>Designed system architecture from scratch; led team of 2 developers with task planning and code reviews.</li>
